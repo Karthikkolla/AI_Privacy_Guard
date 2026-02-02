@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+user_history.db
+.temp_staging/
+Gallery/
